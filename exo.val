@@ -1,0 +1,23 @@
+@load:stdlib
+
+
+
+(defun signe (n)
+  (cond ((< n 0) 'negatif)
+        ((< 0 n) 'positif)
+        ((= n 0) 'nul)))
+
+(map signe (list -2 -1 0 1 2))
+
+
+(defun evenp (n)
+  (cond (( = 0 (% n 2)) t)
+        (( = 1 (% n 2)) nil)))
+
+(map evenp (list -2 -1 0 12 15))
+
+(defun filter (f lst)
+  (cond ((= t (f car(lst)) cons car(lst) (filter (f cdr(lst)))))
+        ((= nil (f car(lst))  (filter (f cdr(lst)))))
+
+(filter evenp (list -2 -1 0 1 2 3 4 5 6)) 

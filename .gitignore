@@ -1,0 +1,9 @@
+# Compiled files
+*.o
+*.d
+
+# Executable
+valisp
+
+# Temporary files
+.nfs*
